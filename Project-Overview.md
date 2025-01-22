@@ -24,7 +24,7 @@ Benefits to the Customer:
 Key Things to Accomplish:
 
 * Develop a robust AI engine that generates context-specific interview questions.
-* Integrate resume parsing, job posting analysis, and web scraping for company-specific insights.
+* Integrate resume parsing and job posting analysis.
 * Create an intuitive user interface for ease of use.
 
 Criteria for Success:
