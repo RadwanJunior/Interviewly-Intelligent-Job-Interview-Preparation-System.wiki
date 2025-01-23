@@ -84,7 +84,7 @@ Key components include:
 * Doc Parsing: Processes resumes and job descriptions.
 * AI Engine: Generates interview questions using RAG and embeddings.
 * Database: SQL for structured data and Pinecone for embeddings.
-* Scraper Module: Optional component to gather company-specific data.
+* Scraper Module: Component to gather company-specific data.
 
 # Anticipated Risks
 Engineering Challenges:
