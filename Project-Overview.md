@@ -62,6 +62,29 @@ Scraper Module:
 * Tools: BeautifulSoup/Selenium.
 * Purpose: Extract company-specific data from public forums and websites.
 
+Modular Monolith Approach:
+
+* Modules:
+1. User Management: Authentication and profiles.
+2. Resume/Job Processing: File parsing and analysis.
+3. Question Generation: RAG-based AI pipeline.
+4. Feedback Analysis: NLP for user feedback.
+* Flow: Each module has dedicated APIs (e.g., /user/, /interview/, /feedback/).
+* Pros: Clear separation of concerns, scalable, easy to migrate.
+* Cons: Limited scalability compared to microservices.
+
+Visual Diagram:
+
+<img width="770" alt="image" src="https://github.com/user-attachments/assets/e4e09eb6-cfc6-4738-879a-727bf1f7c097" />
+
+Key components include:
+
+* Frontend: User interactions like uploads and question previews.
+* Core Backend: Central hub for handling requests and routing them to modules.
+* Doc Parsing: Processes resumes and job descriptions.
+* AI Engine: Generates interview questions using RAG and embeddings.
+* Database: SQL for structured data and Pinecone for embeddings.
+* Scraper Module: Optional component to gather company-specific data.
 
 # Anticipated Risks
 Engineering Challenges:
