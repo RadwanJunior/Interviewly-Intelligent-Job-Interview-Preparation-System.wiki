@@ -106,10 +106,21 @@ Other Risks:
 
 
 # Initial Plans for First Release
+
 Setup Tools:
 
-* Development environments (e.g., GitHub repository, IDEs).
-* Core frameworks and libraries for AI and web development.
+* Development Environment: GitHub repository for version control, with Visual Studio Code as the primary IDE.
+
+* Containerization: Docker for containerizing and managing the application.
+
+Frameworks and Libraries
+
+* Frontend: React.js for building a modern, interactive user interface.
+
+* Backend: Node.js for managing the server-side logic and Python for AI/ML components.
+
+* Database: Pinecone for managing embeddings and PostgreSQL for structured data storage.
+
 
 Minimal Viable Product Goals:
 
