@@ -26,7 +26,7 @@
 | Document Name | Description | Link |
 |---------------|-------------|------|
 | Capstone Business Architecture.pdf  | Business Architecture | https://github.com/RadwanJunior/Interviewly-Intelligent-Job-Interview-Preparation-System/blob/main/Capstone%20Business%20Architecture.pdf |
-| AI Module Research.pdf | AI Module Research | [Link Here] |
+| AI Module Research.pdf | AI Module Research | https://github.com/RadwanJunior/Interviewly-Intelligent-Job-Interview-Preparation-System/blob/main/AI%20Module%20Research.pdf |
 
 ## Semester 1 Progress
 
