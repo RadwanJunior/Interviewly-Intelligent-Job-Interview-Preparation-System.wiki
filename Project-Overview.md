@@ -155,3 +155,8 @@ Testing Strategy:
 * Feedback loops with early adopters
 * AI model refinement based on user interactions
 
+
+# Design 
+
+Throughout the development process, we made several key design decisions to ensure a consistent, user-friendly experience. One of our main choices was adopting a clean, modern interface with a white and green theme. Green was chosen because it represents growth, opportunity, and a sense of progress, perfectly aligning with the goal of helping users prepare for job interviews. We emphasized clarity and accessibility by using readable fonts, soft shadows, and rounded components to create a welcoming and professional feel. We also opted for a step-by-step workflow layout, allowing users to navigate the process without feeling overwhelmed. Reusability and modularity were also top priorities in our UI component design, which influenced our decision to use a consistent card-based layout.
+
