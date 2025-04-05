@@ -27,6 +27,13 @@ Key Things to Accomplish:
 * Integrate resume parsing and job posting analysis.
 * Create an intuitive user interface for ease of use.
 
+High-Level Requirements:
+
+* Resume & job description upload
+* AI-generated interview questions
+* Simulated interview experience with recorded responses
+* AI-driven feedback & improvement suggestions
+
 Criteria for Success:
 
 * Accurate and relevant question generation.
@@ -34,30 +41,29 @@ Criteria for Success:
 * Deployment of a functional Minimal Viable Product by the end of the project.
 
 
-# Expected/Anticipated Architecture
+# System Architecture
 The system leverages advanced AI techniques, including Retrieval-Augmented Generation (RAG) and generative AI, to provide personalized and comprehensive interview preparation materials.
 
 Frontend:
 
-* Framework: React.js
+* Framework: Next.js
 * Features: Resume upload, question preview, and feedback section.
 
 Backend:
 
-* Framework: Node.js/Spring Boot
+* Framework: Python
 * Features: API for question generation and data retrieval.
 
 AI Engine:
 
-* Model: GPT-based or custom NLP models.
-* Training Data: Public interview datasets, company reviews, and industry-specific questions.
+* Model: Gemini
 
 Database:
 
-* Type: NoSQL (MongoDB) or SQL (PostgreSQL).
+* Type: Supabase (PostgreSQL)
 * Stores: User data, resumes, and company-specific data.
 
-Scraper Module:
+Scraper Module (Not used yet):
 
 * Tools: BeautifulSoup/Selenium.
 * Purpose: Extract company-specific data from public forums and websites.
@@ -73,9 +79,14 @@ Modular Monolith Approach:
 * Pros: Clear separation of concerns, scalable, easy to migrate.
 * Cons: Limited scalability compared to microservices.
 
-Visual Diagram:
+Expected Diagram:
 
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/e4e09eb6-cfc6-4738-879a-727bf1f7c097" />
+
+Current Diagram:
+
+<img width="615" alt="Screenshot 2025-04-04 at 8 03 01 PM" src="https://github.com/user-attachments/assets/fb698596-6aeb-4746-a555-d8fdb390908a" />
+
 
 Key components include:
 
@@ -83,7 +94,7 @@ Key components include:
 * Core Backend: Central hub for handling requests and routing them to modules.
 * Doc Parsing: Processes resumes and job descriptions.
 * AI Engine: Generates interview questions using RAG and embeddings.
-* Database: SQL for structured data and Pinecone for embeddings.
+* Database: PostgreSQL for structured data and Pinecone for embeddings.
 * Scraper Module: Component to gather company-specific data.
 
 # Anticipated Risks
@@ -111,24 +122,36 @@ Setup Tools:
 
 * Development Environment: GitHub repository for version control, with Visual Studio Code as the primary IDE.
 
-* Containerization: Docker for containerizing and managing the application.
 
 Frameworks and Libraries
 
-* Frontend: React.js for building a modern, interactive user interface.
+* Frontend: Next.js for building a modern, interactive user interface.
 
-* Backend: Node.js for managing the server-side logic and Python for AI/ML components.
+* Backend: Python for managing the server-side logic and AI/ML components.
 
-* Database: Pinecone for managing embeddings and PostgreSQL for structured data storage.
+* Database: Pinecone for managing embeddings and Supabase (PostgreSQL) for structured data storage.
+
+* PDF and DOC Parsing: PDF Parser and DOCX libraries for extracting resume information.
 
 
 Minimal Viable Product Goals:
 
+* Signup/Login
 * Basic question-generation capability.
 * User upload functionality for resumes and job postings.
-* Integration of company-specific insights.
+* Audio interviews
 
-Testing:
+Next Phase Goals:
 
-* Conduct alpha testing with a controlled group of users.
-* Collect feedback for iterative improvements.
+* RAG Model
+* Video Interviews
+* Tone and Voice Feedback
+
+Testing Strategy:
+
+* Unit and integration testing
+* A/B testing for UI/UX optimization
+* Security testing to protect user data
+* Feedback loops with early adopters
+* AI model refinement based on user interactions
+
