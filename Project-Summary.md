@@ -1,0 +1,38 @@
+## Team Member Contributions
+
+| Team Member | Contribution Summary |
+|-------------|----------------------|
+| Adham       | Workflow page, Resume and job description parsing, Research, Testing |
+| Marwan         | Interview page, Backend, Database, Research, Testing |
+| Mohamad     | UI, Signup/Login, Documentation, Presentation, Testing |
+
+## Issues Considered & Resolved
+
+- **User Authentication Flow** – Decided between OAuth and custom implementation. Chose OAuth for simplicity and security.
+- **Resume Parsing Accuracy** – Resolved inconsistencies in resume section identification by using PDF Parser and DOCX.
+- **UI/UX Feedback** – Improved design based on user feedback.
+- **Avoiding Costs** – Used tools and frameworks to avoid costs. Gemini is an example of an AI model to avoid costs.
+
+## Estimated Time Spent Per Member
+
+| Team Member | Time Spent (hrs) | Key Tasks |
+|-------------|------------------|-----------|
+| Adham       | 50               | Workflow, Resume and job description parsing, Research, Testing |
+| Marwan         | 50               | Interview page, Backend, Database, Research, Testing |
+| Mohamad     | 50               | UI, Signup/Login, Documentation, Presentation, Testing |
+
+## Documents Produced
+
+| Document Name | Description | Link |
+|---------------|-------------|------|
+| Capstone Business Architecture.pdf  | Business Architecture | https://github.com/RadwanJunior/Interviewly-Intelligent-Job-Interview-Preparation-System/blob/main/Capstone%20Business%20Architecture.pdf |
+| AI Module Research.pdf | AI Module Research | [Link Here] |
+
+## Semester 1 Progress
+
+We have achieved what we planned for the first semester. We successfully completed the foundational components of our application, including signup/login, resume upload, job-description upload, step navigation, parsing, question generation, audio interview, and preliminary UI/UX. Our internal goals of setting up core workflows and creating a scalable architecture have been met.
+
+## Plan for Second Semester
+
+In the second semester, we plan to enhance the application's AI capabilities by developing a RAG (Retrieval-Augmented Generation) Model. This will enhance question generation while using specific external knowledge sources. We will also implement a mock interview simulator with video input, allowing for tone and voice feedback. We also plan on implementing various testing strategies and principles to make sure our application is properly functioning as intended. Additionally, we aim to prepare for deployment and consider scalability and accessibility features to make the platform production-ready.
+
