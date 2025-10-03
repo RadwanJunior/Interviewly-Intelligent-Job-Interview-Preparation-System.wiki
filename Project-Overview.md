@@ -6,12 +6,13 @@ Our project aims to develop an AI-driven interview preparation tool that customi
 * Adham Radwan (aradw009@uottawa.ca | 300224504): Lead AI Developer, responsible for creating the AI question-generation engine. 
 * Marwan Mashaly (mmash102@uottawa.ca | 300228296): Project Manager, oversees progress and ensures deadlines are met. 
 * Mohamad Bayaa (mbaya053@gmail.ca | 300251448): Full-Stack Developer, manages the user interface and backend integration.
+* Anas Taimah (ataim047@uottawa.ca | 300228842): QA Developer, leads testing for the application.
 
 
 # Customer
 * Name: Ibrahim Bayaa
 * Email: ibayaa@gmail.com
-* Affiliation: PM Consultant Interested in using the product
+* Affiliation: PM Consultant, Interested in using the product
 
 
 # Objectives
@@ -39,6 +40,7 @@ Criteria for Success:
 * Accurate and relevant question generation.
 * Positive user feedback on preparation quality.
 * Deployment of a functional Minimal Viable Product by the end of the project.
+* Polished final product
 
 
 # System Architecture
@@ -65,19 +67,8 @@ Database:
 
 Scraper Module (Not used yet):
 
-* Tools: BeautifulSoup/Selenium.
+* Tool: Gemini
 * Purpose: Extract company-specific data from public forums and websites.
-
-Modular Monolith Approach:
-
-* Modules:
-1. User Management: Authentication and profiles.
-2. Resume/Job Processing: File parsing and analysis.
-3. Question Generation: RAG-based AI pipeline.
-4. Feedback Analysis: NLP for user feedback.
-* Flow: Each module has dedicated APIs (e.g., /user/, /interview/, /feedback/).
-* Pros: Clear separation of concerns, scalable, easy to migrate.
-* Cons: Limited scalability compared to microservices.
 
 Expected Diagram:
 
@@ -108,6 +99,7 @@ Other Risks:
 
 * Limited availability of high-quality data for specific companies.
 * Potential for overfitting the AI model to specific data subsets.
+* Testing all application features and ensuring safety
 
 
 # Legal and Social Issues
@@ -129,7 +121,7 @@ Frameworks and Libraries
 
 * Backend: Python for managing the server-side logic and AI/ML components.
 
-* Database: Pinecone for managing embeddings and Supabase (PostgreSQL) for structured data storage.
+* Database: Supabase (PostgreSQL) for structured data storage.
 
 * PDF and DOC Parsing: PDF Parser and DOCX libraries for extracting resume information.
 
@@ -141,11 +133,6 @@ Minimal Viable Product Goals:
 * User upload functionality for resumes and job postings.
 * Audio interviews
 
-Next Phase Goals:
-
-* RAG Model
-* Video Interviews
-* Tone and Voice Feedback
 
 Testing Strategy:
 
@@ -156,7 +143,27 @@ Testing Strategy:
 * AI model refinement based on user interactions
 
 
+# Second Phase Plans
+
+Now that the core foundation of the application is functional, the second phase of development will focus on enhancing intelligence, expanding interaction modes, and improving personalization. Our goals are to evolve the platform from a basic mock interview tool into a fully adaptive AI coaching system.
+
+
+Next Phase Goals:
+
+* RAG Model: Implement retrieval-based AI to generate more context-aware interview questions.
+* Video Interviews: Add a video interview mode using webcam recording.
+* Interview Planning: Generate personalized study plans based on the user’s target role and timeline.
+* QA and Testing: Improve reliability through structured testing and quality checks.
+
+
+Testing Strategy:
+
+* Expand mock datasets to cover multiple job categories
+* Conduct live evaluations with early adopters
+* Introduce automated regression testing for AI answer consistency
+* Use staged rollouts for interview modes (Text → Audio → Video)
+
+
 # Design 
 
 Throughout the development process, we made several key design decisions to ensure a consistent, user-friendly experience. One of our main choices was adopting a clean, modern interface with a white and green theme. Green was chosen because it represents growth, opportunity, and a sense of progress, perfectly aligning with the goal of helping users prepare for job interviews. We emphasized clarity and accessibility by using readable fonts, soft shadows, and rounded components to create a welcoming and professional feel. We also opted for a step-by-step workflow layout, allowing users to navigate the process without feeling overwhelmed. Reusability and modularity were also top priorities in our UI component design, which influenced our decision to use a consistent card-based layout.
-
