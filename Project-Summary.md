@@ -2,9 +2,10 @@
 
 | Team Member | Contribution Summary |
 |-------------|----------------------|
-| Adham       | Workflow page, Resume and job description parsing, Research, Testing |
-| Marwan         | Interview page, Backend, Database, Research, Testing |
-| Mohamad     | UI, Signup/Login, Documentation, Presentation, Testing |
+| Adham       | Workflow page, Resume and job description parsing, Research, RAG, Fixing bugs, Testing |
+| Marwan         | Interview page, Backend, Database, Research, Video, RAG, Fixing bugs, Testing |
+| Mohamad     | UI, Signup/Login, Documentation, Presentation, Create Plan, Fixing bugs, Testing |
+| Anas     | RAG, Fixing bugs, Documentation, Presentation, Testing |
 
 ## Issues Considered & Resolved
 
@@ -20,6 +21,7 @@
 | Adham       | 50               | Workflow, Resume and job description parsing, Research, Testing |
 | Marwan         | 50               | Interview page, Backend, Database, Research, Testing |
 | Mohamad     | 50               | UI, Signup/Login, Documentation, Presentation, Testing |
+| Anas     | 0                | RAG, Fixing bugs, Documentation, Presentation, Testing |
 
 ## Documents Produced
 
@@ -35,4 +37,8 @@ We have achieved what we planned for the first semester. We successfully complet
 ## Plan for Second Semester
 
 In the second semester, we plan to enhance the application's AI capabilities by developing a RAG (Retrieval-Augmented Generation) Model. This will enhance question generation while using specific external knowledge sources. We will also implement a mock interview simulator with video input, allowing for tone and voice feedback. We also plan on implementing various testing strategies and principles to make sure our application is properly functioning as intended. Additionally, we aim to prepare for deployment and consider scalability and accessibility features to make the platform production-ready.
+
+## Semester 2 Progress
+
+
 
