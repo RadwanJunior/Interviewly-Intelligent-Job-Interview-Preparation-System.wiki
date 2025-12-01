@@ -5,7 +5,7 @@
 | Adham       | Workflow page, Resume and job description parsing, Research, RAG, Fixing bugs, Testing |
 | Marwan         | Interview page, Backend, Database, Research, Video, RAG, Fixing bugs, Testing |
 | Mohamad     | UI, Signup/Login, Documentation, Presentation, Create Plan, Fixing bugs, Testing |
-| Anas     | RAG, Fixing bugs, Documentation, Presentation, Testing |
+| Anas     | RAG, Fixing bugs, Documentation, Presentation, Testing, Deployment |
 
 ## Issues Considered & Resolved
 
@@ -13,15 +13,16 @@
 - **Resume Parsing Accuracy** – Resolved inconsistencies in resume section identification by using PDF Parser and DOCX.
 - **UI/UX Feedback** – Improved design based on user feedback.
 - **Avoiding Costs** – Used tools and frameworks to avoid costs. Gemini is an example of an AI model to avoid costs.
+- **App Deployment** – Multiple services to be deployed together, such as frontend, backend, and rag/n8n.
 
 ## Estimated Time Spent Per Member
 
-| Team Member | Time Spent (hrs) | Key Tasks |
-|-------------|------------------|-----------|
-| Adham       | 50               | Workflow, Resume and job description parsing, Research, Testing |
-| Marwan         | 50               | Interview page, Backend, Database, Research, Testing |
-| Mohamad     | 50               | UI, Signup/Login, Documentation, Presentation, Testing |
-| Anas     | 0                | RAG, Fixing bugs, Documentation, Presentation, Testing |
+| Team Member | Time Spent (hrs) | Semesters | Key Tasks | 
+|-------------|------------------|-----------|-----------|
+| Adham       | 100               | 2 | Workflow, Resume and job description parsing, Research, Testing |
+| Marwan         | 100             | 2 | Interview page, Backend, Database, Research, Testing |
+| Mohamad     | 100               | 2 | UI, Signup/Login, Documentation, Presentation, Testing |
+| Anas     | 50                | 1 | RAG, Fixing bugs, Documentation, Presentation, Testing |
 
 ## Documents Produced
 
