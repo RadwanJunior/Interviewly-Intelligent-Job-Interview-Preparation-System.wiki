@@ -7,7 +7,7 @@
 | Mohamad     | UI, Signup/Login, Documentation, Presentation, Create Plan, Fixing bugs, Testing |
 | Anas     | RAG, Fixing bugs, Documentation, Presentation, Testing, Deployment |
 
-## Issues Considered & Resolved
+## Challenges Considered & Resolved
 
 - **User Authentication Flow** – Decided between OAuth and custom implementation. Chose OAuth for simplicity and security.
 - **Resume Parsing Accuracy** – Resolved inconsistencies in resume section identification by using PDF Parser and DOCX.
@@ -23,6 +23,8 @@
 | Marwan         | 100             | 2 | Interview page, Backend, Database, Research, Testing |
 | Mohamad     | 100               | 2 | UI, Signup/Login, Documentation, Presentation, Testing |
 | Anas     | 50                | 1 | RAG, Fixing bugs, Documentation, Presentation, Testing |
+
+* Meeting Hours and Notes located in codespace
 
 ## Documents Produced
 
