@@ -41,5 +41,8 @@ In the second semester, we plan to enhance the application's AI capabilities by 
 
 ## Semester 2 Progress
 
+Real-time Interview Flow:
+
+<img width="432" height="465" alt="Screenshot 2025-12-01 at 12 00 23 AM" src="https://github.com/user-attachments/assets/b2b8ef53-6852-4761-82f3-ed907741d660" />
 
 
