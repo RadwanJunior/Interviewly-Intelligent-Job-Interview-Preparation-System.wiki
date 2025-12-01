@@ -166,6 +166,7 @@ Testing Strategy:
 * Use staged rollouts for interview modes (Text → Audio → Video)
 
 QA Cycle:
+
 <img width="578" height="221" alt="Screenshot 2025-12-01 at 12 52 35 AM" src="https://github.com/user-attachments/assets/39925f59-424c-4bb0-a2d7-663b52dd7311" />
 
 
