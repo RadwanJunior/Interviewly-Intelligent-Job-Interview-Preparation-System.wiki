@@ -50,15 +50,16 @@ Real-time Interview Flow:
 <img width="432" height="465" alt="Screenshot 2025-12-01 at 12 00 23 AM" src="https://github.com/user-attachments/assets/b2b8ef53-6852-4761-82f3-ed907741d660" />
 
 ## Quality Assurance
-Total Test Cases Created: 458
-* Backend:
-Passing Test Cases: 246
-Failing Test Cases: 0
-Additional Test Cases Needed: 10
-* Frontend:
-Passing Test Cases: 212
-Failing Test Cases: 0
-Additional Test Cases Needed: 40
+
+Tools used:
+
+* Jest
+* Pytest
+* Playwright
+
+QA Cycle:
+
+<img width="578" height="221" alt="Screenshot 2025-12-01 at 12 52 35 AM" src="https://github.com/user-attachments/assets/39925f59-424c-4bb0-a2d7-663b52dd7311" />
 
 
 ## Lessons Learned
