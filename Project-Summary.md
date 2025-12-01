@@ -41,6 +41,8 @@ In the second semester, we plan to enhance the application's AI capabilities by 
 
 ## Semester 2 Progress
 
+During the second semester, the team focused on completing the core intelligence, reliability, and deployment components of the platform. We successfully implemented our RAG (Retrieval-Augmented Generation) model, which significantly improved the accuracy and contextual relevance of interview question generation and feedback. In addition, we developed the Create Prep Plan feature, one of the core functionalities of the application, allowing users to generate structured and personalized interview preparation plans. On the quality assurance side, we established a comprehensive testing framework that included both unit tests and integration tests. This resulted in 100% backend coverage and 80% frontend coverage, ensuring high reliability and maintainability across the system. Throughout the semester, we also systematically addressed and resolved existing issues and bugs, improving overall system stability. Finally, we completed the full deployment of the project, successfully integrating the frontend, backend, and RAG services into a functioning production ready environment.
+
 Real-time Interview Flow:
 
 <img width="432" height="465" alt="Screenshot 2025-12-01 at 12 00 23 AM" src="https://github.com/user-attachments/assets/b2b8ef53-6852-4761-82f3-ed907741d660" />
