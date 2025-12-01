@@ -13,7 +13,7 @@
 - **Resume Parsing Accuracy** – Resolved inconsistencies in resume section identification by using PDF Parser and DOCX.
 - **UI/UX Feedback** – Improved design based on user feedback.
 - **Avoiding Costs** – Used tools and frameworks to avoid costs. Gemini is an example of an AI model to avoid costs.
-- **App Deployment** – Multiple services to be deployed together, such as frontend, backend, and rag/n8n.
+- **App Deployment** – Multiple services deployed together, such as frontend, backend, and rag/n8n. This was accomplished using koyeb.
 
 ## Estimated Time Spent Per Member
 
