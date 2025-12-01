@@ -49,6 +49,18 @@ Real-time Interview Flow:
 
 <img width="432" height="465" alt="Screenshot 2025-12-01 at 12 00 23 AM" src="https://github.com/user-attachments/assets/b2b8ef53-6852-4761-82f3-ed907741d660" />
 
+## Quality Assurance
+Total Test Cases Created: 458
+* Backend:
+Passing Test Cases: 246
+Failing Test Cases: 0
+Additional Test Cases Needed: 10
+* Frontend:
+Passing Test Cases: 212
+Failing Test Cases: 0
+Additional Test Cases Needed: 40
+
+
 ## Lessons Learned
 
 Throughout the development of this project, we gained several key insights that shaped both our technical approach and our understanding of efficient team workflows. One of the most significant lessons was that building with scalability in mind does not need to be costly; by choosing the right tools, we were able to design a system capable of growing without incurring unnecessary expenses. We also learned the substantial value of automation workflows—integrations such as n8n and automated pipelines saved considerable time and effort, allowing the team to focus more on solving core development challenges rather than repeating manual tasks. Additionally, implementing a RAG-based model demonstrated the potential of targeted AI. By grounding responses in curated external knowledge, we were able to personalize interview preparation and enhance the quality of generated content beyond what traditional models offer. Together, these lessons strengthened our technical decision-making and improved the overall maturity of our development process.
