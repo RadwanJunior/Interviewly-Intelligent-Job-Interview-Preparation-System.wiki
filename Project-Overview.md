@@ -65,7 +65,7 @@ Database:
 * Type: Supabase (PostgreSQL)
 * Stores: User data, resumes, and company-specific data.
 
-Scraper Module (Not used yet):
+Scraper Module:
 
 * Tool: Gemini
 * Purpose: Extract company-specific data from public forums and websites.
@@ -74,9 +74,9 @@ Expected Diagram:
 
 <img width="770" alt="image" src="https://github.com/user-attachments/assets/e4e09eb6-cfc6-4738-879a-727bf1f7c097" />
 
-Current Diagram:
+Final Diagram:
 
-<img width="615" alt="Screenshot 2025-04-04 at 8 03 01 PM" src="https://github.com/user-attachments/assets/fb698596-6aeb-4746-a555-d8fdb390908a" />
+<img width="393" height="467" alt="Screenshot 2025-11-30 at 11 16 55 PM" src="https://github.com/user-attachments/assets/9d8d18ab-06b5-49c8-848a-11af0bd2300a" />
 
 
 Key components include:
@@ -94,6 +94,7 @@ Engineering Challenges:
 * Difficulty in ensuring accurate and relevant AI-generated questions.
 * Integration of multiple data sources into a seamless user experience.
 * Balancing processing speed with detailed analysis.
+* Deploying all services, including frontend, backend, and rag/n8n
 
 Other Risks:
 
@@ -148,12 +149,13 @@ Testing Strategy:
 Now that the core foundation of the application is functional, the second phase of development will focus on enhancing intelligence, expanding interaction modes, and improving personalization. Our goals are to evolve the platform from a basic mock interview tool into a fully adaptive AI coaching system.
 
 
-Next Phase Goals:
+Second Phase Goals:
 
 * RAG Model: Implement retrieval-based AI to generate more context-aware interview questions.
 * Video Interviews: Add a video interview mode using webcam recording.
 * Interview Planning: Generate personalized study plans based on the user’s target role and timeline.
 * QA and Testing: Improve reliability through structured testing and quality checks.
+* Deployment: Deploying all services
 
 
 Testing Strategy:
