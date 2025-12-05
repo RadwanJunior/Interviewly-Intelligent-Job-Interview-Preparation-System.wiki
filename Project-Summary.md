@@ -5,7 +5,7 @@
 | Adham       | Workflow page, Resume and job description parsing, Research, RAG, Fixing bugs, Testing |
 | Marwan         | Interview page, Backend, Database, Research, Video, RAG, Fixing bugs, Testing |
 | Mohamad     | UI, Signup/Login, Documentation, Presentation, Create Plan, Fixing bugs, Testing |
-| Anas     | RAG, Fixing bugs, Documentation, Presentation, Testing, Deployment |
+| Anas     | RAG, Set up Staging and Production Environments, Set up CICD and workflows, Fixing bugs, Documentation, Presentation, Testing |
 
 ## Challenges Considered & Resolved
 
