@@ -22,7 +22,7 @@
 | Adham       | 100               | 2 | Workflow, Resume and job description parsing, Research, Testing |
 | Marwan         | 100             | 2 | Interview page, Backend, Database, Research, Testing |
 | Mohamad     | 100               | 2 | UI, Signup/Login, Documentation, Presentation, Testing |
-| Anas     | 50                | 1 | RAG, Fixing bugs, Documentation, Presentation, Testing |
+| Anas     | 50                | 1 | RAG, Set up staging and prod, Fixing bugs, Documentation, Presentation, Testing |
 
 * Meeting Hours and Notes located in codespace
 
